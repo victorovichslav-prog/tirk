@@ -86,27 +86,6 @@
       "tag": "proxy-2",
       "protocol": "vless",
       "settings": {
-        "address": "51.158.206.26",
-        "port": 23576,
-        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "fuck.rkn",
-          "fingerprint": "firefox",
-          "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "shortId": "01"
-        }
-      }
-    },
-    {
-      "tag": "proxy-3",
-      "protocol": "vless",
-      "settings": {
         "address": "51.158.206.34",
         "port": 23576,
         "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
@@ -125,12 +104,12 @@
       }
     },
     {
-      "tag": "proxy-4",
+      "tag": "proxy-3",
       "protocol": "vless",
       "settings": {
-        "address": "185.86.145.141",
-        "port": 31312,
-        "id": "8254e249-8efe-480e-9def-0a965167b822",
+        "address": "51.158.206.26",
+        "port": 23576,
+        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -138,55 +117,15 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "ya.ru",
+          "serverName": "fuck.rkn",
           "fingerprint": "firefox",
-          "publicKey": "F3ZzIq_TPiL-4PZVYqp8KaEvz8lwaryC63HMNLdbZXI",
-          "shortId": "15affa0af66dfc79"
+          "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+          "shortId": "01"
         }
       }
     },
     {
-      "tag": "proxy-5",
-      "protocol": "vless",
-      "settings": {
-        "address": "5.178.85.33",
-        "port": 443,
-        "id": "17213fe7-767f-40ad-8012-71721994ecd3",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "vk.mensnewspaper.ru",
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "proxy-6",
-      "protocol": "vless",
-      "settings": {
-        "address": "185.86.145.174",
-        "port": 20004,
-        "id": "037e9b95-2f3a-42a0-be0d-28fd92e3d9bd",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ligastavok.ru",
-          "fingerprint": "android",
-          "publicKey": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
-          "shortId": "f28145401b4f633a"
-        }
-      }
-    },
-    {
-      "tag": "proxy-7",
+      "tag": "proxy-4",
       "protocol": "vless",
       "settings": {
         "address": "de.axolab.org",
@@ -207,27 +146,90 @@
       }
     },
     {
-      "tag": "proxy-8",
+      "tag": "proxy-5",
       "protocol": "vless",
       "settings": {
-        "address": "104.21.46.87",
+        "address": "31.177.111.173",
         "port": 443,
-        "id": "1bcc3093-5dc5-45a1-becc-4bf133cb1267",
+        "id": "98582180-51b5-4d51-88c7-a6b56ad9217c",
         "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "lunex.zonexbest.xyz",
-          "fingerprint": "chrome",
+          "serverName": "sigmacaspi.com",
+          "fingerprint": "qq",
           "alpn": [
-            "h3"
+            "http/1.1"
           ]
         },
         "wsSettings": {
-          "path": "/Lunex",
-          "host": "lunex.zonexbest.xyz"
+          "path": "/2deee175bc8715b3ws",
+          "host": "sigmacaspi.com"
+        }
+      }
+    },
+    {
+      "tag": "proxy-6",
+      "protocol": "vless",
+      "settings": {
+        "address": "5.178.85.134",
+        "port": 443,
+        "id": "b219ab9a-60c9-4a9f-8797-d062f4a5ef45",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "crank.kachow.ink",
+          "fingerprint": "chrome",
+          "publicKey": "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ",
+          "shortId": "5c12900f3fc5d9ee"
+        }
+      }
+    },
+    {
+      "tag": "proxy-7",
+      "protocol": "vless",
+      "settings": {
+        "address": "185.86.147.85",
+        "port": 9443,
+        "id": "06285b43-b428-4512-9e49-715154406d4a",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "smotrim.ru",
+          "fingerprint": "chrome",
+          "publicKey": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
+          "shortId": "a72e90b4"
+        }
+      }
+    },
+    {
+      "tag": "proxy-8",
+      "protocol": "vless",
+      "settings": {
+        "address": "185.86.145.141",
+        "port": 31312,
+        "id": "8254e249-8efe-480e-9def-0a965167b822",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ya.ru",
+          "fingerprint": "firefox",
+          "publicKey": "F3ZzIq_TPiL-4PZVYqp8KaEvz8lwaryC63HMNLdbZXI",
+          "shortId": "15affa0af66dfc79"
         }
       }
     },
@@ -235,21 +237,18 @@
       "tag": "proxy-9",
       "protocol": "vless",
       "settings": {
-        "address": "104.18.2.92",
+        "address": "5.178.85.33",
         "port": 443,
-        "id": "538193f3-8f09-483f-9a0c-4ee2b2af9d0e",
-        "encryption": "none"
+        "id": "17213fe7-767f-40ad-8012-71721994ecd3",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "tcp",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "abibas.nl.eu.org",
-          "fingerprint": "firefox"
-        },
-        "wsSettings": {
-          "path": "/l33tLhx0SFASG4l9FERJ1g",
-          "host": "abibas.nl.eu.org"
+          "serverName": "vk.mensnewspaper.ru",
+          "fingerprint": "ios"
         }
       }
     },
@@ -257,21 +256,22 @@
       "tag": "proxy-10",
       "protocol": "vless",
       "settings": {
-        "address": "172.67.136.139",
-        "port": 2083,
-        "id": "cf9b375b-0eff-4762-b312-1ed73c051940",
-        "encryption": "none"
+        "address": "46.8.210.76",
+        "port": 14443,
+        "id": "dcff7fd3-2689-4f21-96a9-98479cf2b1e3",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "tcp",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cf.meiqiu816.top",
-          "fingerprint": "chrome"
-        },
-        "wsSettings": {
-          "path": "/cfws",
-          "host": "cf.meiqiu816.top"
+          "serverName": "gate.quota-ai.net",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2",
+            "http/1.1"
+          ]
         }
       }
     },
@@ -279,21 +279,21 @@
       "tag": "proxy-11",
       "protocol": "vless",
       "settings": {
-        "address": "104.21.94.139",
-        "port": 2083,
-        "id": "cf9b375b-0eff-4762-b312-1ed73c051940",
+        "address": "188.114.97.3",
+        "port": 443,
+        "id": "e7727c1e-c5a7-4810-b31a-2eeb22f95d6d",
         "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cf.meiqiu816.top",
+          "serverName": "kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.Dev",
           "fingerprint": "chrome"
         },
         "wsSettings": {
-          "path": "/cfws",
-          "host": "cf.meiqiu816.top"
+          "path": "telegram+channel+:+@pandavpntc",
+          "host": "kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.Dev"
         }
       }
     },
@@ -301,7 +301,29 @@
       "tag": "proxy-12",
       "protocol": "vless",
       "settings": {
-        "address": "172.66.40.229",
+        "address": "104.21.219.160",
+        "port": 443,
+        "id": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "jp3.yohototo.top",
+          "fingerprint": "chrome"
+        },
+        "wsSettings": {
+          "path": "/tyxyws",
+          "host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "tag": "proxy-13",
+      "protocol": "vless",
+      "settings": {
+        "address": "188.114.99.137",
         "port": 2096,
         "id": "4574ff5c-01b6-4eb2-a32a-aaaef69a3d62",
         "encryption": "none"
@@ -323,52 +345,10 @@
       }
     },
     {
-      "tag": "proxy-13",
-      "protocol": "vless",
-      "settings": {
-        "address": "188.114.98.0",
-        "port": 443,
-        "id": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "jp3.yohototo.top"
-        },
-        "wsSettings": {
-          "path": "tyxyws",
-          "host": "jp3.yohototo.top"
-        }
-      }
-    },
-    {
       "tag": "proxy-14",
       "protocol": "vless",
       "settings": {
-        "address": "188.114.99.137",
-        "port": 2083,
-        "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "site.check-looks.space"
-        },
-        "wsSettings": {
-          "path": "/",
-          "host": "site.check-looks.space"
-        }
-      }
-    },
-    {
-      "tag": "proxy-15",
-      "protocol": "vless",
-      "settings": {
-        "address": "104.21.0.87",
+        "address": "104.21.0.1",
         "port": 443,
         "id": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
         "encryption": "none"
@@ -378,7 +358,10 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "jp3.yohototo.top",
-          "fingerprint": "safari"
+          "fingerprint": "firefox",
+          "alpn": [
+            "http/1.1"
+          ]
         },
         "wsSettings": {
           "path": "/tyxyws",
@@ -387,24 +370,45 @@
       }
     },
     {
-      "tag": "proxy-16",
+      "tag": "proxy-15",
       "protocol": "vless",
       "settings": {
-        "address": "104.21.33.59",
-        "port": 443,
-        "id": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+        "address": "104.21.94.139",
+        "port": 2083,
+        "id": "cf9b375b-0eff-4762-b312-1ed73c051940",
         "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "jp3.yohototo.top",
-          "fingerprint": "firefox"
+          "serverName": "cf.meiqiu816.top",
+          "fingerprint": "safari"
         },
         "wsSettings": {
-          "path": "%2Ftyxyws",
-          "host": "jp3.yohototo.top"
+          "path": "/cfws",
+          "host": "cf.meiqiu816.top"
+        }
+      }
+    },
+    {
+      "tag": "proxy-16",
+      "protocol": "vless",
+      "settings": {
+        "address": "172.64.145.94",
+        "port": 443,
+        "id": "5dc15e15-f285-4a9d-959b-0e4fbdd77b63",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "powered-by-surena.configfarsi695fd01a94fe7.workers.dev"
+        },
+        "wsSettings": {
+          "path": "/",
+          "host": "powered-by-surena.configfarsi695fd01a94fe7.workers.dev"
         }
       }
     },
@@ -422,7 +426,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "jp3.yohototo.top",
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "wsSettings": {
           "path": "/tyxyws",
@@ -434,24 +438,21 @@
       "tag": "proxy-18",
       "protocol": "vless",
       "settings": {
-        "address": "188.114.99.0",
+        "address": "172.67.159.162",
         "port": 443,
-        "id": "9983627b-bb13-483d-b789-05024496a239",
+        "id": "538193f3-8f09-483f-9a0c-4ee2b2af9d0e",
         "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "tjc.ensf.top",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
+          "serverName": "abibas.nl.eu.org",
+          "fingerprint": "chrome"
         },
         "wsSettings": {
-          "path": "/api/v1/tjc_payment_intent",
-          "host": "tjc.ensf.top"
+          "path": "/l33tLhx0SFASG4l9FERJ1g",
+          "host": "abibas.nl.eu.org"
         }
       }
     },
@@ -459,21 +460,21 @@
       "tag": "proxy-19",
       "protocol": "vless",
       "settings": {
-        "address": "104.17.70.206",
-        "port": 8443,
-        "id": "bb92a111-892e-48a9-ab64-18e263edd643",
+        "address": "172.67.73.213",
+        "port": 443,
+        "id": "8d42d29a-ed53-4684-a9ff-6b33826149de",
         "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "freenettunneling.sahanwickraramasinghe.tech",
+          "serverName": "aio.eth0.dpdns.org",
           "fingerprint": "chrome"
         },
         "wsSettings": {
-          "path": "/",
-          "host": "freenettunneling.sahanwickraramasinghe.tech"
+          "path": "/aioproxybot/94.23.144.99-2053",
+          "host": "aio.eth0.dpdns.org"
         }
       }
     },
